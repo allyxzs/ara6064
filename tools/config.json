@@ -1,0 +1,33 @@
+{
+ "n": 6064,
+ "name": "Urban Water & Floods Guide",
+ "function": "Educational guide to urban flood prevention",
+ "palette": "#facc15",
+ "layout": "checklist",
+ "port": 60640,
+ "defaults": [
+  28.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  18.0,
+  3.0,
+  22.0,
+  35.71
+ ],
+ "inputs": [
+  "Prevention topics to cover in the guide",
+  "Topics already covered",
+  "Topics added per week",
+  "Weeks to finish the guide"
+ ],
+ "outputs": [
+  "Topics still to cover",
+  "Needed per week",
+  "Projected topics covered",
+  "Guide progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 58 L60 30 L92 58 M38 52 v44 h44 V52\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 76 l7 7 l14-15\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
