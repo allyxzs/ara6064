@@ -1,0 +1,10 @@
+name: ara6064
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Water & Floods Guide — Educational guide to urban flood prevention (ARA 6064, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6064:
+    main: src/main.cr
